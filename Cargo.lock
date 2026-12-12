@@ -3757,6 +3757,7 @@ dependencies = [
  "slotmap",
  "tokio",
  "tracing",
+ "url",
  "webbrowser",
  "wgpu_context",
  "winit",
